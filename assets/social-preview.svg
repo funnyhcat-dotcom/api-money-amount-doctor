@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="api-money-amount-doctor social preview">
+  <rect width="1280" height="640" fill="#052e16"/>
+  <rect x="76" y="86" width="1128" height="468" rx="36" fill="#020617" stroke="#22c55e" stroke-width="4"/>
+  <text x="125" y="210" fill="#f0fdf4" font-family="ui-monospace, Menlo, monospace" font-size="54" font-weight="700">api-money-amount-doctor</text>
+  <text x="125" y="295" fill="#bbf7d0" font-family="system-ui" font-size="34">Make money fields impossible to misunderstand.</text>
+  <text x="125" y="382" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="30">minor units • currency • rounding • taxes • validation</text>
+  <rect x="125" y="430" width="535" height="62" rx="14" fill="#22c55e"/>
+  <text x="150" y="471" fill="#052e16" font-family="ui-monospace, Menlo, monospace" font-size="27" font-weight="700">npx api-money-amount-doctor</text>
+</svg>
